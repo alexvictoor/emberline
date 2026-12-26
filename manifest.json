@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Emberline",
+  "short_name": "Emberline",
+  "description": "Fly a courier glider at speed through four worlds. Tilt your phone to steer. Plays offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#0d1b22",
+  "theme_color": "#0d1b22",
+  "categories": ["games"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
